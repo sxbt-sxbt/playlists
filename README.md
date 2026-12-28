@@ -4,6 +4,20 @@ Two music collections, curated by **sxbt**, available on Spotify, Apple Music an
 
 [Official links / Linktree](https://linktr.ee/sxbt)
 
+<!-- latest-chillwave-additions:start -->
+## Latest chillwave additions
+
+Updated 2026-12-25 (JST). Tracks added to the chillwave / dreamwave / atmospheric playlist curated by sxbt between 2026-12-18 and 2026-12-25:
+
+- 2026-12-18 — Innervisions - Monsoon Coast
+- 2026-12-20 — Rameses B x GHOSTSHELL - Sick Love
+- 2026-12-20 — Fleur Amiette - Rose - Cyter Remix (Remix by Cyter)
+- 2026-12-22 — Neologisticism - Aerospace
+- 2026-12-23 — SPHERES - No Turning Back
+
+Listen to the playlist on [Spotify](https://open.spotify.com/playlist/0256WkRrbhMUy1tQISlIwC) · [Apple Music](https://music.apple.com/playlist/chillwave-synthwave-vaporwave/pl.u-AKRyT2vAM4x) · [YouTube](https://youtube.com/playlist?list=PL8MyWputQEZuBL05sDfFF1qGzanaA3FHO). Full archive: [2026 chillwave additions](updates/chillwave-2026.md).
+<!-- latest-chillwave-additions:end -->
+
 ## English
 
 ### Chillwave / Dreamwave / Atmospheric 🪐🌴

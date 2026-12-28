@@ -5,6 +5,8 @@ Two music collections, curated by **sxbt**, available on Spotify, Apple Music an
 [Official links / Linktree](https://linktr.ee/sxbt) · [Weekly playlist updates on Substack](https://sxbt1122.substack.com/)
 
 <!-- latest-chillwave-additions:start -->
+![Chillwave, dreamwave, atmospheric playlist cover](assets/playlist-cover.jpg)
+
 ## Latest chillwave additions
 
 Updated 2026-12-25 (JST). Tracks added to the chillwave / dreamwave / atmospheric playlist curated by sxbt between 2026-12-18 and 2026-12-25:

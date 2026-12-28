@@ -2,7 +2,7 @@
 
 Two music collections, curated by **sxbt**, available on Spotify, Apple Music and YouTube. Choose the playlist that fits your mood and listen on your preferred platform. The playlists are updated regularly; track availability and order may differ between platforms.
 
-[Official links / Linktree](https://linktr.ee/sxbt)
+[Official links / Linktree](https://linktr.ee/sxbt) · [Weekly playlist updates on Substack](https://sxbt1122.substack.com/)
 
 <!-- latest-chillwave-additions:start -->
 ## Latest chillwave additions
